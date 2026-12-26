@@ -72,8 +72,8 @@ const muhammad = {
 
 ### 🔥 **What I'm Up To**
 
-- 🎓 Studying **Software Engineering** at university
-- 💻 Building **Windows & macOS** applications
+- 🎓 I'm university student 
+- 💻 Building web
 - 🌱 Learning modern frameworks and best practices
 - 🤝 Open to collaboration on interesting projects
 - 💬 Ask me about **programming, languages, or tech**
